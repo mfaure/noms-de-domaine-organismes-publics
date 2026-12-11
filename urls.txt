@@ -10,7 +10,6 @@ https://weinbourg.hanau-lapetitepierre.alsace
 https://www.hanau-lapetitepierre.alsace
 https://handschuheim.alsace
 https://hatten.alsace
-https://www.holtzheim.alsace
 https://lohr.alsace
 https://www.lohr.alsace
 https://mlsaverne.alsace
@@ -2054,6 +2053,7 @@ https://mljvierzon.com
 https://www.mlpaysretz.com
 https://mlpresquileguerandaise.com
 http://www.mlpresquileguerandaise.com
+https://mltechnowest.com
 https://www.mltechnowest.com
 https://mltouraine.com
 https://www.mltouraine.com
@@ -2479,8 +2479,6 @@ https://ruffieu.com
 https://www.ruffieu.com
 https://sail-sous-couzan.com
 https://www.sail-sous-couzan.com
-https://saint-affrique-les-montagnes.com
-https://www.saint-affrique-les-montagnes.com
 http://saint-agil.com
 https://saint-andre-de-l-epine.com
 https://www.saint-andre-de-l-epine.com
@@ -4215,6 +4213,7 @@ https://www.agglo-boulonnais.fr
 https://www.agglo-cambrai.fr
 https://www.agglo-chaumont.fr
 https://www.agglo-cobas.fr
+https://agglo-colmar.fr
 https://www.agglo-compiegne.fr
 https://www.agglo-epinal.fr
 https://www.agglo-fecampcauxlittoral.fr
@@ -4223,6 +4222,7 @@ https://www.agglo-forbach.fr
 https://www.agglo-gpso.fr
 https://www.agglo-grandgueret.fr
 https://www.agglo-haguenau.fr
+https://agglo-henincarvin.fr
 https://www.agglo-henincarvin.fr
 https://www.agglo-larochelle.fr
 https://www.agglo-laval.fr
@@ -4432,7 +4432,6 @@ https://amagne.fr
 https://www.amagne.fr
 https://www.amance.fr
 https://amance-70.fr
-http://amancey.fr
 http://www.amancey.fr
 https://www.amancy.fr
 https://www.amanlis.fr
@@ -4627,6 +4626,7 @@ https://maritimeberck.aphp.fr
 https://melbase.aphp.fr
 https://mon.aphp.fr
 https://otms-g02.aphp.fr
+https://pharmacie-hospitaliere-ageps.aphp.fr
 https://pitiesalpetriere.aphp.fr
 https://ptah.aphp.fr
 https://raymondpoincare.aphp.fr
@@ -4874,7 +4874,6 @@ https://www.astille.fr
 https://www.asv-cdc.fr
 https://atd31.fr
 https://www.athee-21.fr
-https://www.athee-mayenne.fr
 https://www.athee-sur-cher.fr
 https://www.athies.fr
 https://www.athis.fr
@@ -5473,6 +5472,7 @@ https://avignonet-lauragais.fr
 https://avioth.fr
 https://www.avioth.fr
 https://www.avirey-lingey.fr
+https://www.aviron-eure.fr
 https://www.avizeviticampus.fr
 http://www.barreau-amiens.avocat.fr
 https://barreau-avignon.avocat.fr
@@ -6160,7 +6160,6 @@ https://blanquefortsurbriolance.fr
 https://www.blanzac.fr
 https://www.blanzy71.fr
 https://blargies.fr
-https://www.blars.fr
 https://www.blasimon.fr
 https://www.blausasc.fr
 https://blauvac.fr
@@ -7575,7 +7574,6 @@ https://www.cdc-pays-othe.fr
 https://www.cdc-portesduberry.fr
 https://www.cdc-portesentredeuxmers.fr
 https://cdc-psq.fr
-https://www.cdc-sourcesdelorne.fr
 https://www.cdcaag.fr
 https://cdcdubazadais.fr
 https://www.cdcdupaysdandaine.fr
@@ -7756,6 +7754,7 @@ http://www.cerisy-la-foret.fr
 https://cerizay.fr
 https://www.cerizay.fr
 https://cernay-les-reims.fr
+https://cernay86.fr
 https://www.cernaylaville.fr
 http://www.cernayleglise.fr
 https://cernex.fr
@@ -7856,6 +7855,7 @@ https://www.chalosaintmars.fr
 https://www.chalossetursan.fr
 https://chalus63.fr
 https://www.chalus87.fr
+https://zensast.cham.fr
 https://chamagne.fr
 https://www.chamagne.fr
 https://www.chamalieres-sur-loire.fr
@@ -8431,6 +8431,7 @@ https://www.cize.fr
 https://www.cize-jura.fr
 https://claira.fr
 https://www.clairavaux23.fr
+https://clairefontaine-en-yvelines.fr
 https://www.clairefontaine-en-yvelines.fr
 https://www.clairoix.fr
 http://www.claix16.fr
@@ -11517,11 +11518,11 @@ https://galey.fr
 https://galfingue.fr
 https://www.galfingue.fr
 http://www.galgan.fr
-https://www.galgon.fr
 https://galluis.fr
 https://www.gamaches.fr
 https://www.gamaches-en-vexin.fr
 https://www.gambais.fr
+https://gandrange.fr
 https://www.gandrange.fr
 https://www.gap-tallard-durance.fr
 https://www.garancieres-en-beauce.fr
@@ -12241,7 +12242,6 @@ https://dismoidixmots.culture.gouv.fr
 https://enquetes.culture.gouv.fr
 https://fetedelamusique.culture.gouv.fr
 https://forumentreprendreculture.culture.gouv.fr
-http://franceterme.culture.gouv.fr
 https://histoiredesarts.culture.gouv.fr
 http://www.inventaire.culture.gouv.fr
 https://journeesarchitecture.culture.gouv.fr
@@ -12307,7 +12307,6 @@ https://workers.prochainement.transport.data.gouv.fr
 https://proxy.transport.data.gouv.fr
 https://status.transport.data.gouv.fr
 https://workers.transport.data.gouv.fr
-https://webmail.data.gouv.fr
 https://www.data.gouv.fr
 http://www.massif-central.datar.gouv.fr
 https://telecarto.datara.gouv.fr
@@ -12324,6 +12323,7 @@ https://achats.defense.gouv.fr
 https://admissio.defense.gouv.fr
 https://www.alidade.defense.gouv.fr
 https://armement.defense.gouv.fr
+https://www.armement.defense.gouv.fr
 https://cerpair-questionnaires.defense.gouv.fr
 https://contractuels.civils.defense.gouv.fr
 https://www.civils.defense.gouv.fr
@@ -12618,6 +12618,7 @@ https://www.geolittoral.developpement-durable.gouv.fr
 https://ressources.geomce.developpement-durable.gouv.fr
 https://geopred.developpement-durable.gouv.fr
 http://geostandards.developpement-durable.gouv.fr
+https://geothermie.developpement-durable.gouv.fr
 https://gidaf.developpement-durable.gouv.fr
 https://www.grand-est.developpement-durable.gouv.fr
 https://www.dm.guadeloupe.developpement-durable.gouv.fr
@@ -12791,7 +12792,6 @@ http://www.centre-val-de-loire.drdjscs.gouv.fr
 http://www.normandie.drdjscs.gouv.fr
 http://www.nouvelle-aquitaine.drdjscs.gouv.fr
 http://www.paca.drdjscs.gouv.fr
-http://www.pays-de-la-loire.drdjscs.gouv.fr
 https://dreets.gouv.fr
 https://auvergne-rhone-alpes.dreets.gouv.fr
 https://bourgogne-franche-comte.dreets.gouv.fr
@@ -13134,6 +13134,7 @@ https://www.plateforme-elios.fse.gouv.fr
 https://www.plateforme-eolys.fse.gouv.fr
 https://www.rec-plateforme-elios.fse.gouv.fr
 https://www.rec-plateforme-eolys.fse.gouv.fr
+http://fvjs.gouv.fr
 https://www.gard.gouv.fr
 https://www.geoportail-urbanisme.gouv.fr
 https://www.georisques.gouv.fr
@@ -13141,6 +13142,7 @@ https://www.gers.gouv.fr
 https://ssl.giped.gouv.fr
 https://www.giped.gouv.fr
 https://www.gironde.gouv.fr
+https://www.grand-est.gouv.fr
 http://www.grippe-aviaire.gouv.fr
 http://www.grippeaviaire.gouv.fr
 http://www.guadeloupe.gouv.fr
@@ -13327,6 +13329,7 @@ https://img.diffusion.jeunesse-sports.gouv.fr
 https://osiris.formation.extranet.jeunesse-sports.gouv.fr
 https://tam.extranet.jeunesse-sports.gouv.fr
 http://jeunesse-vie-associative.gouv.fr
+http://jeunesses.gouv.fr
 https://www.jeveuxaider.gouv.fr
 https://compte.journal-officiel.gouv.fr
 https://comptes-syndicats.journal-officiel.gouv.fr
@@ -13416,7 +13419,6 @@ https://sondage-rsm.mer.gouv.fr
 https://www.mer.gouv.fr
 https://concertation.merlittoral2030.gouv.fr
 https://mes-aides.gouv.fr
-https://www.mes-aides.gouv.fr
 https://www.meuse.gouv.fr
 https://www.miqcp.gouv.fr
 https://4p-auth-uat.modernisation.gouv.fr
@@ -13432,6 +13434,7 @@ https://interne.candidature.monmaster.gouv.fr
 https://www.monparcourshandicap.gouv.fr
 http://mont-saint-michel.gouv.fr
 https://montsaintmichel.gouv.fr
+https://www.morbihan.gouv.fr
 https://mc.moselle.gouv.fr
 https://www.point-numerique.moselle.gouv.fr
 https://www.moselle.gouv.fr
@@ -13760,7 +13763,6 @@ https://lettre-d-information.sports.gouv.fr
 https://www.pass.sports.gouv.fr
 https://recherche-educateur.sports.gouv.fr
 https://scic.sports.gouv.fr
-http://tandem.sports.gouv.fr
 http://isoprod.back.tandem.sports.gouv.fr
 https://www.sports.gouv.fr
 https://admin.sportsdenature.gouv.fr
@@ -13888,6 +13890,7 @@ https://grand-couronne.fr
 https://www.grand-cubzaguais.fr
 https://www.grand-dax.fr
 https://www.grand-dole.fr
+https://grand-figeac.fr
 https://www.grand-figeac.fr
 https://www.grand-fougeray.fr
 https://grand-lac.fr
@@ -14390,6 +14393,7 @@ http://hieres-sur-amby.fr
 http://www.hieres-sur-amby.fr
 http://www.hiers-brouage.fr
 https://www.hilsenheim.fr
+https://hindisheim.fr
 https://www.hindisheim.fr
 https://www.hinx.fr
 https://www.hipsheim.fr
@@ -14670,7 +14674,7 @@ https://www.joigny-sur-meuse.fr
 https://www.joinville-le-pont.fr
 https://www.jonchere-saint-maurice.fr
 https://joncherey.fr
-http://www.joncherysursuippe.fr
+https://www.joncherysursuippe.fr
 https://www.joncy.fr
 https://www.jongieux.fr
 https://www.jonquerettes.fr
@@ -14786,6 +14790,7 @@ https://www.keskastel.fr
 https://kesseldorf.fr
 https://kienheim.fr
 https://www.kienheim.fr
+https://www.kiffis.fr
 https://www.kilstett.fr
 https://kindwiller.fr
 https://www.kindwiller.fr
@@ -15705,6 +15710,7 @@ http://le04.fr
 http://www.le04.fr
 https://leabremontier.fr
 https://www.leaz.fr
+https://lebalcon.fr
 https://www.lebardon.fr
 https://www.lebarroux.fr
 https://lebeage.fr
@@ -16006,6 +16012,7 @@ https://www.lesbrulais.fr
 https://www.lescabannes81.fr
 https://www.lescale.fr
 https://lescar.fr
+https://www.lescar.fr
 https://www.leschampsgeraux.fr
 http://www.leschapellesbourbon.fr
 https://www.lescheraines.fr
@@ -17059,6 +17066,7 @@ https://mairie-bachy.fr
 https://mairie-bailleau-armenonville.fr
 https://www.mairie-bailleau-armenonville.fr
 https://www.mairie-bailly.fr
+https://mairie-baisieux.fr
 https://www.mairie-baisieux.fr
 https://mairie-balagnysurtherain.fr
 https://www.mairie-balagnysurtherain.fr
@@ -17146,6 +17154,7 @@ https://www.mairie-blagnac.fr
 https://mairie-blaye.fr
 https://www.mairie-blaye.fr
 https://www.mairie-blesignac.fr
+https://www.mairie-blou.fr
 https://www.mairie-bohars.fr
 https://www.mairie-boissiere-ecole.fr
 https://www.mairie-boissise-le-roi.fr
@@ -17326,6 +17335,7 @@ https://mairie-ciboure.fr
 https://www.mairie-cintegabelle.fr
 https://www.mairie-civens.fr
 https://www.mairie-civrieux01.fr
+http://www.mairie-clavans-en-haut-oisans.fr
 https://mairie-claviers.fr
 https://mairie-climbach.fr
 https://www.mairie-climbach.fr
@@ -18505,7 +18515,6 @@ https://www.mairie-tilly78.fr
 https://www.mairie-tonneins.fr
 https://www.mairie-torteron.fr
 https://mairie-touget.fr
-https://www.mairie-toul.fr
 https://www.mairie-toulenne.fr
 https://www.mairie-tournefeuille.fr
 http://www.mairie-tournehem.fr
@@ -18557,6 +18566,7 @@ https://www.mairie-vars16.fr
 http://mairie-vaucresson.fr
 https://mairie-vaudreuille.fr
 https://mairie-vaux.fr
+https://www.mairie-vayres-essonne.fr
 https://mairie-vbm.fr
 https://www.mairie-vbm.fr
 https://www.mairie-vedene.fr
@@ -20385,7 +20395,6 @@ https://provenceazur.msa.fr
 https://reunion.msa.fr
 https://sudaquitaine.msa.fr
 https://sudchampagne.msa.fr
-https://msm-normandie.fr
 https://www.msm-normandie.fr
 https://msvc.fr
 https://mudaison.fr
@@ -20743,6 +20752,7 @@ https://nouzerines.fr
 https://www.nouzilly.fr
 https://noves.fr
 https://novillard.fr
+https://www.novy-chevrieres.fr
 https://www.noyal.fr
 https://www.noyal-muzillac.fr
 https://www.noyal-pontivy.fr
@@ -20977,6 +20987,7 @@ http://www.ot-valbonnais.fr
 https://www.ota-porto.fr
 https://ottersthal.fr
 https://www.ottersthal.fr
+https://ottmarsheim.fr
 https://www.ottmarsheim.fr
 https://www.ottonville-ricrange.fr
 https://www.ottrott.fr
@@ -21601,7 +21612,7 @@ https://www.pomeys.fr
 https://pommeret22.fr
 https://www.pommeret22.fr
 http://www.pommerieux.fr
-https://www.pommeritlevicomte.fr
+http://www.pommeritlevicomte.fr
 https://www.pommeuse.fr
 http://www.pommevic.fr
 https://pomoy.fr
@@ -21774,7 +21785,6 @@ https://www.premeyzel.fr
 https://www.premilhat.fr
 https://www.prenois.fr
 https://www.preseau.fr
-https://www.presilly.fr
 https://presles-et-thierny.fr
 https://www.presles-et-thierny.fr
 http://www.pressagny-l-orgueilleux.fr
@@ -21891,6 +21901,7 @@ https://www.puyravault17.fr
 https://www.puysaintandre.fr
 https://puysaintmartin.fr
 https://puysaintpierre.fr
+https://www.puysaintpierre.fr
 https://www.puysanieres.fr
 https://puyvalador-rieutort.fr
 https://www.puyvert.fr
@@ -23471,7 +23482,6 @@ http://www.saintestephe.fr
 https://sainteterre.fr
 https://www.sainteterre.fr
 https://saintethorette.fr
-http://www.saintethorette.fr
 https://www.saintetienneautemple.fr
 https://www.saintetiennedefougeres.fr
 https://saintetiennedemermorte.fr
@@ -24228,7 +24238,6 @@ https://www.savoie.fr
 https://savoie-dechets.fr
 http://colette-magny-lys-lez-lannoy.savoirsnumeriques5962.fr
 http://desrousseaux-armentieres.savoirsnumeriques5962.fr
-http://jean-jaures-vieux-conde.savoirsnumeriques5962.fr
 http://blaise-pascal.savoirsnumeriques62.fr
 http://cuallacci-frevent.savoirsnumeriques62.fr
 http://descartes-montaigne-lievin.savoirsnumeriques62.fr
@@ -25614,7 +25623,6 @@ https://www.uza40.fr
 https://www.uzaylevenon.fr
 https://www.uzech-les-oules.fr
 https://www.uzemain.fr
-https://uzerche.fr
 https://www.uzes.fr
 https://www.vaas.fr
 https://www.vabre.fr
@@ -25906,7 +25914,6 @@ https://vendeuil-caply.fr
 https://www.vendeuil-caply.fr
 https://vendeuil02.fr
 https://www.vendeuil02.fr
-https://vendeuvre-sur-barse.fr
 https://www.vendeuvre-sur-barse.fr
 https://www.vendhuile.fr
 https://www.vendin-le-vieil.fr
@@ -26213,6 +26220,7 @@ https://www.ville-albert.fr
 https://ville-algrange.fr
 https://www.ville-alignan-du-vent.fr
 http://ville-allennes-les-marais.fr
+http://www.ville-allennes-les-marais.fr
 https://www.ville-allonville.fr
 https://www.ville-allouagne.fr
 https://ville-amberieuenbugey.fr
@@ -26798,7 +26806,6 @@ https://ville-longueilannel.fr
 https://www.ville-longueilannel.fr
 https://ville-longuenesse.fr
 https://www.ville-longuenesse.fr
-https://ville-longvic.fr
 https://www.ville-lorette.fr
 https://www.ville-loudeac.fr
 https://ville-loudun.fr
@@ -27567,7 +27574,7 @@ http://www.vimy.fr
 https://vinantes.fr
 https://www.vinantes.fr
 https://vinassan.fr
-https://vinay.fr
+http://vinay.fr
 https://www.vinay.fr
 https://vinay51.fr
 https://www.vincelles.fr
@@ -27588,7 +27595,6 @@ https://www.vinssurcaramy.fr
 https://www.vinzelles-63.fr
 https://vinzelles71.fr
 https://www.vinzelles71.fr
-https://www.vinzieux.fr
 https://violay1004.fr
 https://violes.fr
 https://www.violes.fr
@@ -28328,7 +28334,7 @@ http://saintbonnetletroncy.net
 http://www.saintbonnetletroncy.net
 https://saintclement19.net
 https://www.sainte-suzanne-sur-vire.net
-http://saintefoylagrande.net
+https://saintefoylagrande.net
 https://www.saintefoylagrande.net
 http://saintjuery.net
 https://www.saintjuery.net
@@ -28478,6 +28484,7 @@ https://www.carnols.org
 https://cauxetsauzens.org
 https://www.cazeres-sur-adour.org
 https://www.cc-macs.org
+http://cc-pays-sources.org
 http://cc-royans-vercors.org
 http://www.cc-royans-vercors.org
 https://www.ccm3r.org
@@ -28767,7 +28774,6 @@ http://pij-velay.org
 http://www.pij-velay.org
 https://www.pimms-nimes.org
 https://plasnes.org
-https://www.plasnes.org
 https://plumelec.org
 https://www.plumelec.org
 http://polysonnance.org
@@ -28832,6 +28838,7 @@ https://sytevom.org
 https://www.temis.org
 https://jeunes.terresdelorraine.org
 https://www.tourtour.org
+http://tregueux.org
 https://tresses.org
 https://www.tresses.org
 http://trizay-perche.org
@@ -28881,7 +28888,6 @@ https://passculture.pro
 https://integration.passculture.pro
 https://rejoignez.perimetre.pro
 https://default.prod02.stratis.pro
-https://default.prod03.stratis.pro
 https://www.artisanat974.re
 https://braspanon.re
 https://www.braspanon.re
